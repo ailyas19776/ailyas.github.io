@@ -1,7 +1,7 @@
 # ailyas19776.github.io
 
 ### Resume
-<a href="https://docs.google.com/document/d/1ewQ3YkSR7iC6M_0lI7SYiw3-ZR9zFnfQ/edit?usp=sharing&ouid=101705638309564772098&rtpof=true&sd=true"> Link for Resume </a>
+<a href="https://docs.google.com/document/d/1UqQaXvs7JkEey0BjivgOkUCwgx-34e7N67LkgB9nl_M/edit?usp=sharing"> Link for Resume </a>
 
 ### Project 1 -- Lapce Software Tool
 [Lapce Text Editor](https://github.com/lapce/lapce.git)
